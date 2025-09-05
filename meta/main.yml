@@ -1,0 +1,18 @@
+galaxy_info:
+  role_name: ssjweb         # 역할 이름 (Galaxy에 등록될 이름)
+  author: sonsejin          # 작성자 (GitHub 계정이나 본인 이름)
+  description: Demo Web Service role   # 역할 설명
+  company: ""               # 회사 이름 (없으면 비워둬도 됨)
+  license: MIT              # 라이선스 (MIT, GPL-2.0-or-later 등 표준 형식)
+  min_ansible_version: 2.9  # 최소 요구되는 Ansible 버전
+  platforms:                # 지원되는 OS/플랫폼 목록
+    - name: EL
+      versions:
+        - 8
+        - 9
+  galaxy_tags:              # Galaxy에서 검색될 태그 (키워드)
+    - web
+    - demo
+    - apache
+
+dependencies: []            # 이 역할을 실행하기 전에 필요한 다른 role
